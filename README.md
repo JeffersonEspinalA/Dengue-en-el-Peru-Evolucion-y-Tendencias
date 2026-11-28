@@ -1,2 +1,3 @@
-# Evolucion-del-Dengue-en-el-Peru
-Desarrollo de un dashboard interactivo en Power BI para visualizar y analizar la evolución de los casos de dengue en el Perú (2013-2023), explorando su distribución por género, grupos etarios, temporadas y departamentos.
+# Dengue en el Perú: Evolución y Tendencias
+Desarrollo de un dashboard interactivo en Power BI para analizar la evolución de los casos de dengue en el Perú durante el periodo 2013-2023. Se realizó un análisis de la distribución de casos según género, grupos etarios, estaciones del año y departamentos, permitiendo identificar tendencias temporales y patrones geográficos y demográficos mediante indicadores y visualizaciones interactivas.
+<img width="1162" height="652" alt="Captura de pantalla 2026-11-27 195432" src="https://github.com/user-attachments/assets/82c7c68a-ca4c-48b5-9c40-07649cce7afd" />
