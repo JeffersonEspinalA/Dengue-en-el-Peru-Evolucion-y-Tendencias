@@ -2,6 +2,16 @@
 
 Dashboard interactivo en Power BI que analiza más de 1 millón de casos de dengue notificados en el Perú entre 2000 y 2025. Permite explorar cómo ha evolucionado la enfermedad en el tiempo, dónde se concentra, a quién afecta y qué tan grave es.
 
+## Contenido
+ 
+- [Objetivo](#objetivo)
+- [Fuente de datos](#fuente-de-datos)
+- [Modelo de datos](#modelo-de-datos)
+- [Medidas DAX](#medidas-dax)
+- [Estructura del dashboard](#estructura-del-dashboard)
+- [Hallazgos principales](#hallazgos-principales)
+- [Herramientas utilizadas](#herramientas-utilizadas)
+
 ## Objetivo
  
 Responder cuatro preguntas sobre el dengue en el Perú:
@@ -74,12 +84,16 @@ Edad Promedio = AVERAGE(Fact_Casos[edad_anios])
 - Evolución anual de casos (2000-2025).
 - Distribución mensual de casos (estacionalidad).
 - Filtros: año, departamento y tipo de diagnóstico.
+
+<img width="1917" height="1078" alt="Página 1 Resumen general" src="https://github.com/user-attachments/assets/74fa4816-a2f1-4b29-91fa-7b259d049e0e" />
  
 ### Página 2: Análisis geográfico
 - Mapa de burbujas con los departamentos de mayor número de casos.
 - Top 10 departamentos.
 - Top 10 distritos.
 - Filtros: año y tipo de diagnóstico.
+
+<img width="1917" height="1078" alt="Página 2 Análisis geográfico" src="https://github.com/user-attachments/assets/798e220d-3297-448f-aa17-a663faa3e9f4" />
  
 ### Página 3: Perfil y gravedad
 - Casos por grupo etario.
@@ -87,6 +101,8 @@ Edad Promedio = AVERAGE(Fact_Casos[edad_anios])
 - Composición porcentual por grupo etario y sexo.
 - Distribución porcentual anual según gravedad.
 - Filtros: año y sexo.
+
+<img width="1917" height="1078" alt="Página 3 Perfil y gravedad" src="https://github.com/user-attachments/assets/5d1d1cd1-901d-478a-949a-3f1f0e83d07a" />
 
 ## Hallazgos principales
  
